@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agniel Personal Finance App</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f7f5;
+    --fg: #1c1c1a;
+    --muted: #5b5b56;
+    --accent: #2f6f5e;
+    --card: #ffffff;
+    --border: #e2e2de;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181a;
+      --fg: #ececea;
+      --muted: #a3a39c;
+      --accent: #6fbfa4;
+      --card: #1f2225;
+      --border: #2c2f32;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 5rem;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.25rem;
+  }
+  .tagline {
+    color: var(--muted);
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .card h2 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+    margin: 0 0 0.75rem;
+  }
+  .card p {
+    margin: 0 0 0.75rem;
+  }
+  .card p:last-child {
+    margin-bottom: 0;
+  }
+  a {
+    color: var(--accent);
+  }
+  footer {
+    margin-top: 2.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Agniel Personal Finance App</h1>
+  <p class="tagline">A personal finance app for personal use.</p>
+
+  <div class="card">
+    <h2>What this is</h2>
+    <p>
+      A self-hosted, single-user personal finance tool: transaction tracking,
+      budgeting, and retirement/tax planning. It runs locally and connects to
+      my own bank and investment accounts via Plaid to import transaction and
+      balance data.
+    </p>
+    <p>
+      It is not a commercial product, is not distributed to other users, and
+      does not have a signup flow — this page exists to satisfy the app
+      website requirement for OAuth institutions connected through Plaid.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Data &amp; privacy</h2>
+    <p>
+      Account and transaction data is used solely within this personal app
+      to track my own finances. It is not shared with, sold to, or accessed
+      by any third party beyond Plaid's role as the data connectivity
+      provider between financial institutions and this app.
+    </p>
+    <p>
+      Data is stored locally, not on any shared or public server.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>
+      Questions about data access or this app's use of Plaid can be sent to
+      <a href="mailto:denis.agniel@gmail.com">denis.agniel@gmail.com</a>.
+    </p>
+  </div>
+
+  <footer>
+    Agniel Personal Finance App
+  </footer>
+</main>
+</body>
+</html>
